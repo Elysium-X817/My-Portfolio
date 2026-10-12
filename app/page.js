@@ -2,6 +2,7 @@ import Image from "next/image";
 import Me from '../public/images/talha.jpg'
 import About from "./about/page";
 import Contact from "./contact/page";
+import Project from "./projects/page";
 
 export default function Home() {
   return (
@@ -19,6 +20,7 @@ export default function Home() {
         </div>
       </div>
       <About />
+      <Project />
       <Contact />
     </main>
   );

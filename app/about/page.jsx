@@ -3,15 +3,17 @@ import React from 'react'
 const About = () => {
     return (
         <div id='about' className="bg-[#242424] text-white min-h-screen h-auto flex flex-col gap-6 p-6">
-            <span className='flex flex-col gap-4'>
+            <span className='flex flex-col items-center gap-4'>
                 <h1 className='text-teal-700 text-4xl font-semibold'>Who I Am</h1>
-                <p className='text-[#4484A6] font-[600] font-sans text-xl leading-8 capitalize'>
-                    I am a dedicated Front-End Web Developer focused on building clean, fast,<br />
-                    and accessible, <span className='text-cyan-300'>easy for everyone to use,</span> web applications.
-                </p>
+                <center>
+                    <p className='text-white font-[600] font-sans text-xl leading-8 capitalize'>
+                        I am a dedicated Front-End Web Developer focused on building clean, fast,<br />
+                        and accessible, <span className='text-cyan-300'>easy for everyone to use,</span> web applications.
+                    </p>
+                </center>
             </span>
             <span className='flex flex-col gap-6 ml-9'>
-                <p className='text-5xl font-semibold text-[#AFAE00]'>Here is what I bring to the table:</p>
+                <p className='text-5xl font-semibold text-white'>Here is what I bring to the table:</p>
 
                 <ul className='flex flex-col gap-4'>
                     <li className='text-[#CB7768] text-xl leading-9 capitalize border-2 border-[#2c2c2c] rounded-lg px-6 py-4 w-fit'>
