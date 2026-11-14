@@ -1,46 +1,52 @@
 import React from 'react'
 
 const About = () => {
-    return (
-        <div id='about' className="bg-[#242424] text-white min-h-screen h-auto flex flex-col gap-6 p-6">
-            <span className='flex flex-col items-center gap-4'>
-                <h1 className='text-teal-700 text-4xl font-semibold'>Who I Am</h1>
-                <center>
-                    <p className='text-white font-[600] font-sans text-xl leading-8 capitalize'>
-                        I am a dedicated Front-End Web Developer focused on building clean, fast,<br />
-                        and accessible, <span className='text-cyan-300'>easy for everyone to use,</span> web applications.
-                    </p>
-                </center>
-            </span>
-            <span className='flex flex-col gap-6 ml-9'>
-                <p className='text-5xl font-semibold text-white'>Here is what I bring to the table:</p>
-
-                <ul className='flex flex-col gap-4'>
-                    <li className='text-[#CB7768] text-xl leading-9 capitalize border-2 border-[#2c2c2c] rounded-lg px-6 py-4 w-fit'>
-                        <strong className='text-emerald-300 font-[700]'>HTML5 & CSS3:</strong> Writing clean markup code that structures content<br />
-                        and building responsive, custom designs for all screen sizes.
-                    </li>
-                    <li className='text-[#CB7740] text-xl leading-9 capitalize border-2 border-[#2c2c2c] rounded-lg px-6 py-4 w-fit'>
-                        <strong className='text-emerald-300 font-[700]'>JavaScript (ES6+):</strong> Writing clear logic instructions for how web pages act,
-                        working<br /> with asynchronous data getting information from servers in the background,
-                        and manipulating the DOM<br /> &lt;updating web page content instantly.
-                    </li>
-                    <li className='text-[#CB7759] text-xl leading-9 capitalize border-2 border-[#2c2c2c] rounded-lg px-6 py-4 w-fit'>
-                        <strong className='text-emerald-300 font-[700]'>React.js:</strong> Building interactive user interfaces using modern functional<br />
-                        components, Hooks special functions that manage state and actions,<br /> and reusable UI blocks.
-                    </li>
-                    <li className='text-[#CB7788] text-xl leading-9 capitalize border-2 border-[#2c2c2c] rounded-lg px-6 py-4 w-fit'>
-                        <strong className='text-emerald-300 font-[700]'>Next.js:</strong> Building fast web applications with static generation&gt;<br />
-                        pre-building pages for quick loading and optimized page routing.
-                    </li>
-                </ul>
-            </span>
-            <p className='text-xl font-semibold text-[#4484A6] leading-8 capitalize'>
-                I am ready to collaborate, tackle exciting new web projects, and continue growing
-                as a developer.
-            </p>
+  const skills = [
+    {
+      title: "HTML5 & CSS3",
+      desc: "Writing clean structural code and building responsive, modern custom designs for all screen sizes.",
+    },
+    {
+      title: "JavaScript (ES6+)",
+      desc: "Writing dynamic web page logic, fetching data asynchronously, and manipulating the DOM smoothly.",
+    },
+    {
+      title: "React.js",
+      desc: "Building interactive user interfaces using modern functional components, hooks, and reusable UI blocks.",
+    },
+    {
+      title: "Next.js",
+      desc: "Creating fast web applications with static site generation, server-side rendering, and optimized routing.",
+    },
+  ];
+  return (
+    <section id="about" className="bg-[#18181b] text-white py-24 px-6">
+      <div className="max-w-5xl mx-auto flex flex-col gap-12">
+        <div className="text-center flex flex-col gap-3">
+          <h2 className="text-3xl sm:text-5xl font-bold text-cyan-400">Who I Am</h2>
+          <p className="text-gray-300 text-lg max-w-2xl mx-auto leading-relaxed">
+            I am a dedicated Front-End Web Developer focused on building clean, fast,
+            and accessible, <span className='text-cyan-300'>easy for everyone to use,</span> web applications.
+          </p>
         </div>
-    )
+        <div className="flex flex-col gap-6">
+          <h3 className="text-2xl sm:text-3xl font-semibold text-center md:text-left text-orange-400">
+            What I Bring To the Table: </h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {skills.map((skill, idx) => (
+              <div key={idx} className="bg-[#24242c] p-6 rounded-xl border border-gray-700/60 hover:border-cyan-400/50 transition duration-300 flex flex-col gap-2 shadow-lg">
+                <h4 className="text-xl font-bold text-emerald-400">{skill.title}</h4>
+                <p className="text-gray-300 leading-relaxed text-sm sm:text-base">{skill.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+        <p className="text-center text-lg text-cyan-300 font-medium">
+          I am ready to collaborate, tackle exciting new web projects, and continue growing as a developer.
+        </p>
+      </div>
+    </section>
+  )
 }
 
 export default About
